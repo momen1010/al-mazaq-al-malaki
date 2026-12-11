@@ -9,12 +9,12 @@ import { getFirestore, type Firestore } from "firebase/firestore";
  * موجودة، وإلا بنرجع للقيم المكتوبة هنا.
  */
 const firebaseConfig = {
-  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY || "",
-  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN || "",
-  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID || "",
-  storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET || "",
-  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID || "",
-  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID || "",
+  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY || "AIzaSyCr6vl7DWApztJ1rz5MYvgzOInFiOYT5L8",
+  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN || "al-mazaq-al-malaki.firebaseapp.com",
+  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID || "al-mazaq-al-malaki",
+  storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET || "al-mazaq-al-malaki.firebasestorage.app",
+  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID || "843071781435",
+  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID || "1:843071781435:web:2de601fb91fdd557eaba1e",
 };
 
 /** بيتفعّل لما يبقى فيه إعداد صالح، ولو مش موجود الموقع بيفضل شغال عادي. */
